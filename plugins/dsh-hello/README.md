@@ -24,6 +24,6 @@ When the profile applies the `dsh-hello` row, the host writes `[dsh-hello] loade
 
 | DSH | Status |
 |---|---|
-| `0.3.0-rc.2` | Verified on Desktop: installs, row mounts, metadata shown |
+| `0.3.0-rc.2` | Desktop: installs, row mounts in the live Loader. Plugins page title, description, and icon: not yet verified |
 
 Declared as `engines.dsh` in `package.json`.
