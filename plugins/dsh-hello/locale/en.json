@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hello plugin",
+    "description": "Example bundle that logs a line in the host when it loads and unloads."
+  }
+}
