@@ -2,9 +2,10 @@
 node_modules/
 
 # Build output is committed on purpose: `github:` installs fetch sources and
-# run no build step, so plugins/*/lib/ must ship prebuilt. Do not ignore lib/.
+# run no build step, so packages/*/*/lib/ must ship prebuilt. Do not ignore lib/.
 
 # Package artifacts
+/dist/
 *.tgz
 
 # TypeScript

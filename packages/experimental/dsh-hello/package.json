@@ -42,7 +42,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/kaygod411043/dsh-plugins.git",
-    "directory": "plugins/dsh-hello"
+    "directory": "packages/experimental/dsh-hello"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",

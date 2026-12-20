@@ -27,7 +27,7 @@ importers:
         specifier: ^8.75.0
         version: 8.75.0(eslint@10.17.0)(typescript@5.9.3)
 
-  plugins/dsh-hello:
+  packages/experimental/dsh-hello:
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: ~4.2.0

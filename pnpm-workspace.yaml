@@ -1,5 +1,5 @@
 packages:
-  - plugins/*
+  - packages/*/*
 
 # pnpm >= 10 refuses to run dependency build scripts until allowed. esbuild
 # (pulled in by tsx) only sets up its platform binary in its postinstall.

@@ -27,4 +27,15 @@ jobs:
       # lib/ is committed so `github:` installs need no build step; it must
       # therefore always match what `pnpm build` emits from src/.
       - name: Committed lib/ must match the build
-        run: git diff --exit-code --stat -- 'plugins/*/lib'
+        run: |
+          git diff --exit-code --stat -- 'packages/*/*/lib'
+          test -z "$(git ls-files --others --exclude-standard -- 'packages/*/*/lib')"
+
+      - name: Pack plugin bundles
+        run: pnpm run release:pack
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dsh-plugin-tarballs
+          path: dist/npm/*.tgz
+          if-no-files-found: error

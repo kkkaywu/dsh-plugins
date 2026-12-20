@@ -12,12 +12,12 @@ When the profile applies the `dsh-hello` row, the host writes `[dsh-hello] loade
 
 ## Install
 
-- Desktop: **Plugins → Add plugin**, then pick this directory (`plugins/dsh-hello`).
-- CLI, from this checkout: `dsh plugin --profile <name> add ./plugins/dsh-hello`
+- Desktop: **Plugins → Add plugin**, then pick this directory (`packages/experimental/dsh-hello`).
+- CLI, from this checkout: `dsh plugin --profile <name> add ./packages/experimental/dsh-hello`
 - CLI, from GitHub (the repository root is not a package, so `path:` is required):
 
   ```sh
-  dsh plugin --profile <name> add "github:kaygod411043/dsh-plugins#path:/plugins/dsh-hello"
+  dsh plugin --profile <name> add "github:kaygod411043/dsh-plugins#path:/packages/experimental/dsh-hello"
   ```
 
 ## Compatibility
@@ -25,5 +25,6 @@ When the profile applies the `dsh-hello` row, the host writes `[dsh-hello] loade
 | DSH | Status |
 |---|---|
 | `0.3.0-rc.2` | Verified on Desktop: installs, row mounts in the live Loader, Plugins page title/description/icon shown in English and Chinese |
+| `0.3.0-rc.4` | Verified on Desktop: installs from `packages/experimental/dsh-hello`, row mounts in the live Loader |
 
 Declared as `engines.dsh` in `package.json`.
