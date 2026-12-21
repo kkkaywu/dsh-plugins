@@ -41,7 +41,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kaygod411043/dsh-plugins.git",
+    "url": "git+https://github.com/kkkaywu/dsh-plugins.git",
     "directory": "packages/experimental/dsh-hello"
   },
   "scripts": {

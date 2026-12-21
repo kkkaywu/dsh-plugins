@@ -35,10 +35,10 @@
 dsh plugin --profile <name> add ./packages/experimental/dsh-hello
 
 # 从 GitHub 安装；仓库根不是包，必须带 path: 片段
-dsh plugin --profile <name> add "github:kaygod411043/dsh-plugins#path:/packages/experimental/dsh-hello"
+dsh plugin --profile <name> add "github:kkkaywu/dsh-plugins#path:/packages/experimental/dsh-hello"
 
 # 锁定到某个提交
-dsh plugin --profile <name> add "git+https://github.com/kaygod411043/dsh-plugins.git#<commit>&path:/packages/experimental/dsh-hello"
+dsh plugin --profile <name> add "git+https://github.com/kkkaywu/dsh-plugins.git#<commit>&path:/packages/experimental/dsh-hello"
 
 # 从本地归档包安装（pnpm run release:pack 的产物）
 dsh plugin --profile <name> add "G:\path\to\dsh-plugins\dist\npm\dsh-hello-0.1.0.tgz"

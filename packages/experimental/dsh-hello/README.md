@@ -17,7 +17,7 @@ When the profile applies the `dsh-hello` row, the host writes `[dsh-hello] loade
 - CLI, from GitHub (the repository root is not a package, so `path:` is required):
 
   ```sh
-  dsh plugin --profile <name> add "github:kaygod411043/dsh-plugins#path:/packages/experimental/dsh-hello"
+  dsh plugin --profile <name> add "github:kkkaywu/dsh-plugins#path:/packages/experimental/dsh-hello"
   ```
 
 ## Compatibility

@@ -27,7 +27,7 @@
 
   ```sh
   dsh plugin --profile <name> add ./packages/experimental/dsh-english-assist
-  dsh plugin --profile <name> add "github:kaygod411043/dsh-plugins#path:/packages/experimental/dsh-english-assist"
+  dsh plugin --profile <name> add "github:kkkaywu/dsh-plugins#path:/packages/experimental/dsh-english-assist"
   ```
 
 ## 已知限制
