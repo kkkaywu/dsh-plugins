@@ -13,6 +13,7 @@
 | 插件 | 说明 | 实测 DSH |
 |---|---|---|
 | [dsh-hello](packages/experimental/dsh-hello/) | 示例 bundle：加载和卸载时各写一行宿主日志，用于验证开发环境 | `0.3.0-rc.4` |
+| [dsh-english-assist](packages/experimental/dsh-english-assist/) | 对话中的翻译辅助：输入框草稿译成英文、划词翻译、消息译文/英文版，结果可填回输入框或让 AI 讲解 | `0.3.0-rc.4` |
 
 ### 其他功能分组
 
